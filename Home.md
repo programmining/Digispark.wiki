@@ -3,4 +3,4 @@
 ***
 
 Overview:    
-[Projekts](https://github.com/programmining/Digispark/wiki/Projekts) - 
+[Projekts](https://github.com/programmining/Digispark/wiki/Projekts) - [My First Projekt](https://github.com/programmining/Digispark/wiki/Projekt-Bomb-Windows)
