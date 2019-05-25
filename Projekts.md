@@ -1,1 +1,1 @@
-[Projekt Bomb for Windows](https://github.com/programmining/Digispark/wiki/Projekt-Bomb-Windows)
+[Projekt: Bomb for Windows](https://github.com/programmining/Digispark/wiki/Projekt-Bomb-Windows) 
