@@ -16,7 +16,7 @@
   DigiKeyboard.sendKeyStroke(KEY_ENTER);
   DigiKeyboard.print("set STIMME = createobject(\"sapi.spvoice\")");
   DigiKeyboard.sendKeyStroke(KEY_ENTER);
-  DigiKeyboard.print("STIMME.speak(\"Hallo\")");
+  DigiKeyboard.print("STIMME.speak(\"Haecked\")");
   DigiKeyboard.sendKeyStroke(KEY_ENTER);
   DigiKeyboard.print("loop");
   DigiKeyboard.sendKeyStroke(KEY_Z, MOD_CONTROL_LEFT);
